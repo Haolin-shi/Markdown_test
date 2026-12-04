@@ -113,6 +113,7 @@ console.log(list.map(x => x * 2));
 - 删除线 `~~文字~~`
 - 脚注[^1]
 - 自动目录
+- 点一下赞[^2]
 
 [^1]: 脚注内容会显示在文末（需要平台支持）。
 [^2]:Such an interesting project
