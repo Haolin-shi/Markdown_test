@@ -115,6 +115,7 @@ console.log(list.map(x => x * 2));
 - 自动目录
 
 [^1]: 脚注内容会显示在文末（需要平台支持）。
+[^2]:Such an interesting project
 
 ---
 
