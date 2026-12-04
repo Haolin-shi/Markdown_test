@@ -120,4 +120,4 @@ console.log(list.map(x => x * 2));
 
 ---
 
-*本文件由 DSH 生成，可直接修改练习。*
+*本文件由 deep seek harness 生成，可直接修改练习。*
